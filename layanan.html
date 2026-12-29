@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Layanan &amp; Daftar Harga — TeknoFix Servis</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#konten-utama">Langsung ke konten utama</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand-logo" href="index.html">TeknoFix</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-utama" data-nav-toggle>Menu</button>
+      <nav aria-label="Navigasi utama">
+        <ul class="nav-list" id="nav-utama" data-nav-list>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="tentang.html">Tentang</a></li>
+          <li><a href="layanan.html" aria-current="page">Layanan & Harga</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+          <li><a href="admin/index.html">Admin</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="konten-utama">
+    <section class="section">
+      <div class="container">
+        <h1>Layanan, Daftar Harga &amp; Alur Servis</h1>
+        <div class="filter-bar" role="group" aria-label="Filter kategori layanan">
+          <button class="filter-btn is-active" type="button" data-service-filter="semua">Semua</button>
+          <button class="filter-btn" type="button" data-service-filter="hardware">Hardware</button>
+          <button class="filter-btn" type="button" data-service-filter="perawatan">Perawatan</button>
+          <button class="filter-btn" type="button" data-service-filter="sistem">Sistem &amp; Upgrade</button>
+        </div>
+
+        <div class="grid-3">
+          <article class="card" data-category="perawatan">
+            <img src="assets/img/cleaning-thermal.jpeg" width="800" height="533" alt="Pembersihan kipas dan repaste laptop">
+            <h2>Cleaning &amp; Repaste</h2>
+            <p>Mulai Rp125.000 &middot; Estimasi 1 hari kerja.</p>
+          </article>
+          <article class="card" data-category="hardware">
+            <img src="assets/img/ganti-lcd.jpeg" width="800" height="533" alt="Penggantian panel layar laptop">
+            <h2>Ganti LCD &amp; Engsel</h2>
+            <p>Mulai Rp180.000 (jasa) &middot; Estimasi 1–2 hari kerja.</p>
+          </article>
+          <article class="card" data-category="sistem">
+            <img src="assets/img/upgrade-ssd.jpeg" width="800" height="533" alt="Instalasi SSD dan konfigurasi sistem">
+            <h2>Instalasi OS &amp; Upgrade</h2>
+            <p>Mulai Rp110.000 &middot; Estimasi 1 hari kerja.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="table-wrap">
+          <table>
+            <caption>Daftar Harga Acuan Servis Laptop &amp; Komputer (Ilustrasi)</caption>
+            <thead>
+              <tr>
+                <th scope="col">Kode</th>
+                <th scope="col">Jenis Layanan</th>
+                <th scope="col">Estimasi Waktu</th>
+                <th scope="col">Tarif Jasa</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>SRV-01</td><td>Diagnostik menyeluruh</td><td>30–60 menit</td><td>Rp50.000</td></tr>
+              <tr><td>SRV-02</td><td>Cleaning internal &amp; thermal paste</td><td>1 hari</td><td>Rp125.000</td></tr>
+              <tr><td>SRV-03</td><td>Instalasi ulang OS &amp; driver</td><td>1 hari</td><td>Rp110.000</td></tr>
+              <tr><td>SRV-04</td><td>Pemasangan SSD / RAM &amp; kloning data</td><td>1 hari</td><td>Rp135.000</td></tr>
+              <tr><td>SRV-05</td><td>Penggantian panel LCD / LED</td><td>1–2 hari</td><td>Rp180.000</td></tr>
+              <tr><td>SRV-06</td><td>Perbaikan engsel &amp; casing</td><td>2–3 hari</td><td>Rp220.000</td></tr>
+              <tr><td>SRV-07</td><td>Perbaikan jalur daya motherboard</td><td>2–4 hari</td><td>Rp350.000</td></tr>
+              <tr><td>SRV-08</td><td>Pembersihan PC desktop &amp; cable management</td><td>1 hari</td><td>Rp150.000</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="alur">
+      <div class="container">
+        <h2>Alur Servis</h2>
+        <div class="steps">
+          <div class="step-item"><span class="step-num">1. Pendaftaran</span><p>Catat keluhan dan terbitkan nomor tiket antrean.</p></div>
+          <div class="step-item"><span class="step-num">2. Diagnostik</span><p>Teknisi memeriksa kerusakan dan menyampaikan estimasi.</p></div>
+          <div class="step-item"><span class="step-num">3. Perbaikan</span><p>Eksekusi servis dan uji beban (stress test).</p></div>
+          <div class="step-item"><span class="step-num">4. Pengambilan</span><p>Verifikasi fungsi bersama pelanggan dan serah terima.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Video Panduan Singkat</h2>
+        <figure class="card">
+          <video controls preload="metadata" width="640" height="360">
+            <track kind="captions" src="assets/media/alur-servis.vtt" srclang="id" label="Bahasa Indonesia" default>
+            Browser Anda tidak mendukung pemutar video HTML5.
+          </video>
+          <figcaption>Ringkasan alur servis disertai trek takarir (<code>alur-servis.vtt</code>).</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>TeknoFix Servis</strong>
+        <p>Layanan servis laptop &amp; komputer fiktif (Tugas Akhir Pemrograman Web 1).</p>
+      </div>
+      <div>
+        <p>Kontak fiktif: halo@TeknoFix-fiktif.example | 0812-0000-0106</p>
+        <p><a href="admin/index.html">Dashboard Admin</a> &middot; <a href="layanan.html#alur">Alur Servis</a></p>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
